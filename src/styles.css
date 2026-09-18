@@ -52,3 +52,8 @@ header {
 .week-3 {
     background-color: pink;
 }
+
+.journal-video {
+    margin: 0 auto;
+    padding: 12px;
+}
