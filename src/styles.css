@@ -28,9 +28,27 @@ header {
     width: 100%;
     display: flex;
     flex-direction: column;
-    padding: 8px 0px 8px 12px;
+    padding: 12px 0px 12px 18px;
     box-sizing: border-box;
 }
+
+.journal-title {
+    background-color: white;
+    margin-right: 18px;
+    padding: 4px 0 4px 8px;
+    border-radius: 8px;
+    font-size: 1.5rem;
+}
+
+.information {
+    padding-top: 12px;
+    margin-right: 12px;
+}
+
 .week-2 {
     background-color: aquamarine;
+}
+
+.week-3 {
+    background-color: pink;
 }
