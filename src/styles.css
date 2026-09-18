@@ -1,4 +1,36 @@
 /* styles.css */
+@font-face {
+    font-family: 'main-font';
+    src: url('fonts/RobotoMono-Regular.woff');
+}
+* {
+    font-family: main-font;
+}
 body {
-    background-color: rebeccapurple;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+header {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(63, 19, 105);
+    width: 100%;
+    padding: 20px 0;
+}
+.title {
+    font-size: 4em;
+    color: gold;
+}
+
+.journal {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 8px 0px 8px 12px;
+    box-sizing: border-box;
+}
+.week-2 {
+    background-color: aquamarine;
 }
