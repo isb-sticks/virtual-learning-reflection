@@ -57,6 +57,14 @@ header {
     background-color: pink;
 }
 
+.week-4 {
+    background-color: lightgreen;
+}
+
+.week-5 {
+    background-color: rgb(197, 156, 197);
+}
+
 .journal-video {
     margin: 0 auto;
     padding: 12px;
