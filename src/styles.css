@@ -45,6 +45,10 @@ header {
     margin-right: 12px;
 }
 
+.bio {
+    background-color: beige;
+}
+
 .week-2 {
     background-color: aquamarine;
 }
