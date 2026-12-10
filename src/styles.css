@@ -34,6 +34,7 @@ header {
 
 .journal-title {
     background-color: white;
+    color: black;
     margin-right: 18px;
     padding: 4px 0 4px 8px;
     border-radius: 8px;
@@ -67,6 +68,7 @@ header {
 
 .week-6 {
     background-color: #0F0A0A;
+    color: white;
 }
 
 .week-7 {
