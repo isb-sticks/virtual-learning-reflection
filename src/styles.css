@@ -65,6 +65,31 @@ header {
     background-color: rgb(197, 156, 197);
 }
 
+.week-6 {
+    background-color: #0F0A0A;
+}
+
+.week-7 {
+    background-color: #F5EFED;
+}
+
+.week-8 {
+    background-color: #2292A4;
+}
+
+.week-9 {
+    background-color: #BDBF09;
+}
+
+.week-10 {
+    background-color: #D96C06;
+}
+
+.week-11 {
+    background-color: #F2E863;
+}
+
+
 .journal-video {
     margin: 0 auto;
     padding: 12px;
